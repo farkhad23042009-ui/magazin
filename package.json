@@ -1,0 +1,15 @@
+{
+  "name": "ombor-app",
+  "version": "1.0.0",
+  "description": "OMBOR — omborxona boshqaruv tizimi (Express + SQLite backend)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.3.0",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6"
+  }
+}
